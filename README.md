@@ -10,7 +10,7 @@ Hệ thống web quản lý mặt bằng cho thuê tại tòa nhà phức hợp 
 - **Build tool:** Maven
 - **Server:** Apache Tomcat 10.1.x
 
-## Chức năng chính (đáp ứng 100% yêu cầu đề bài)
+## Chức năng chính
 1. **Thêm mới mặt bằng**  
    - Client‑side validation: định dạng mã, diện tích >20m², tầng 1‑15, giá >1.000.000đ, ngày dd/MM/yyyy, loại & trạng thái đúng giá trị.  
    - Server‑side: kiểm tra trùng mã mặt bằng, ngày kết thúc ≥ ngày bắt đầu +6 tháng.  
