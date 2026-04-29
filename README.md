@@ -60,7 +60,7 @@ Thêm mặt bằng:
 http://localhost:8080/mod3_test/matbang?action=add
 
 ## Cấu trúc thư mục chính
-
+```bash
 src/main/
 ├── java/com/tcomplex/
 │   ├── model/        # MatBang.java
@@ -75,3 +75,4 @@ src/main/
 ├── resources/
 ├── pom.xml
 └── script.sql
+```
